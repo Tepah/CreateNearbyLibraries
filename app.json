@@ -8,8 +8,15 @@
     "scheme": "whatsnearby",
     "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
+    "extra": {
+      "googlePlacesApiKey": "AIzaSyCABPaBddoeaVfI0q49pM5iLqRVCOF3xcE"
+    },
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "config": {
+        "googleMapsApiKey": "AIzaSyCABPaBddoeaVfI0q49pM5iLqRVCOF3xcE"
+      },
+      "bundleIdentifier": "com.anonymous.WhatsNearby"
     },
     "android": {
       "adaptiveIcon": {
@@ -19,7 +26,19 @@
         "monochromeImage": "./assets/images/android-icon-monochrome.png"
       },
       "edgeToEdgeEnabled": true,
-      "predictiveBackGestureEnabled": false
+      "predictiveBackGestureEnabled": false,
+      "config": {
+        "googleMaps": {
+          "apiKey": "AIzaSyCABPaBddoeaVfI0q49pM5iLqRVCOF3xcE"
+        }
+      },
+      "permissions": [
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_FINE_LOCATION"
+      ],
+      "package": "com.anonymous.WhatsNearby"
     },
     "web": {
       "output": "static",
@@ -27,6 +46,7 @@
     },
     "plugins": [
       "expo-router",
+      "expo-dev-client",
       [
         "expo-splash-screen",
         {
